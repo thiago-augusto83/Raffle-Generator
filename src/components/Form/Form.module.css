@@ -1,0 +1,235 @@
+/* ── VARIÁVEIS ─────────────────────────────────────────── */
+.form {
+  --brand: #3c3489;
+  --brand-dark: #2a245e;
+  --brand-light: #eeedfe;
+  --brand-mid: #6b63c7;
+
+  --surface: #ffffff;
+  --surface-2: #f9f8f6;
+  --border: #e2ded8;
+  --border-focus: #3c3489;
+
+  --text-1: #1a1730;
+  --text-2: #5c5877;
+  --text-3: #9a96b0;
+
+  --radius-md: 10px;
+  --radius-xl: 24px;
+
+  --shadow-lg:
+    0 12px 40px rgba(60, 52, 137, 0.14), 0 2px 8px rgba(60, 52, 137, 0.08);
+  --transition: 180ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  font-family: "DM Sans", sans-serif;
+}
+
+/* ── CARD ──────────────────────────────────────────────── */
+.form {
+  width: 100%;
+  max-width: 620px;
+  margin: 0 auto;
+  background: var(--surface);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+}
+
+/* ── SEÇÃO ─────────────────────────────────────────────── */
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 28px 32px;
+  border-bottom: 1px solid var(--border);
+}
+
+.section:last-of-type {
+  border-bottom: none;
+}
+
+/* ── CABEÇALHO DA SEÇÃO ────────────────────────────────── */
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.sectionHeader::before {
+  content: "";
+  display: inline-block;
+  width: 4px;
+  height: 16px;
+  background: var(--brand);
+  border-radius: 99px;
+  flex-shrink: 0;
+}
+
+.sectionHeader span {
+  font-family: "Sora", "DM Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--brand);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+/* ── LABELS (seção 1 — empilhados) ────────────────────── */
+.section > label {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-2);
+  letter-spacing: 0.02em;
+  margin-top: 10px;
+}
+
+.section > label:first-of-type {
+  margin-top: 0;
+}
+
+/* ── INPUTS E TEXTAREA (seção 1) ───────────────────────── */
+.section > input[type="text"],
+.section > input[type="date"],
+.section > input[type="number"],
+.section > textarea {
+  width: 100%;
+  background: var(--surface-2);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-md);
+  font-family: "DM Sans", sans-serif;
+  font-size: 14px;
+  color: var(--text-1);
+  outline: none;
+  transition:
+    border-color var(--transition),
+    box-shadow var(--transition),
+    background var(--transition);
+}
+
+.section > input[type="text"],
+.section > input[type="date"],
+.section > input[type="number"] {
+  height: 42px;
+  padding: 0 12px;
+}
+
+.section > textarea {
+  padding: 10px 12px;
+  min-height: 88px;
+  resize: vertical;
+  line-height: 1.55;
+}
+
+.section > input::placeholder,
+.section > textarea::placeholder {
+  color: var(--text-3);
+}
+
+.section > input:focus,
+.section > textarea:focus {
+  border-color: var(--border-focus);
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(60, 52, 137, 0.12);
+}
+
+/* ── ROW 3 COLUNAS (seção 2) ───────────────────────────── */
+.row3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+  width: 100%;
+}
+
+/* ── FIELD (label + input empilhados dentro do .row3) ─── */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.field label {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-2);
+  letter-spacing: 0.02em;
+}
+
+.field input {
+  width: 100%;
+  height: 42px;
+  padding: 0 12px;
+  background: var(--surface-2);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-md);
+  font-family: "DM Sans", sans-serif;
+  font-size: 14px;
+  color: var(--text-1);
+  outline: none;
+  transition:
+    border-color var(--transition),
+    box-shadow var(--transition),
+    background var(--transition);
+}
+
+.field input::placeholder {
+  color: var(--text-3);
+}
+
+.field input:focus {
+  border-color: var(--border-focus);
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(60, 52, 137, 0.12);
+}
+
+/* ── BOTÃO SUBMIT ──────────────────────────────────────── */
+.btnSubmit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  height: 52px;
+  background: #3c3489;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-family: "Sora", "DM Sans", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition:
+    background 180ms cubic-bezier(0.4, 0, 0.2, 1),
+    box-shadow 180ms cubic-bezier(0.4, 0, 0.2, 1),
+    transform 180ms cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 14px rgba(60, 52, 137, 0.4);
+}
+
+.btnSubmit:hover {
+  background: #2a245e;
+  box-shadow: 0 6px 20px rgba(60, 52, 137, 0.5);
+  transform: translateY(-1px);
+}
+
+.btnSubmit:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(60, 52, 137, 0.3);
+}
+
+.btnSubmit:disabled {
+  background: #9a96b0;
+  box-shadow: none;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ── RESPONSIVO ────────────────────────────────────────── */
+@media (max-width: 520px) {
+  .section {
+    padding: 22px 20px;
+  }
+  .row3 {
+    grid-template-columns: 1fr;
+  }
+}

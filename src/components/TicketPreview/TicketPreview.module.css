@@ -1,0 +1,33 @@
+.previewBox {
+  width: 70%;
+  height: 70%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+.receiptContainer {
+  background-color: blue;
+  border-radius: 16px 0 0 16px;
+  width: 35%;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+.previewContainer {
+  border: 1px solid blue;
+  border-radius: 0 16px 16px 0;
+  width: 65%;
+  height: 100%;
+}
+
+.number,
+.name {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  transform: rotate(180deg);
+}
