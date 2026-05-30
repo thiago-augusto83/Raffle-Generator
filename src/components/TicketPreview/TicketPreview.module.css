@@ -1,33 +1,115 @@
-.previewBox {
-  width: 70%;
-  height: 70%;
+.ticketBox {
+  width: 100%;
+  height: 75%;
+  border-radius: 16px 16px 0 0;
   display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: center;
 }
 
-.receiptContainer {
-  background-color: blue;
-  border-radius: 16px 0 0 16px;
-  width: 35%;
+/* -------------------------------------------------------------------- */
+
+.leftSide {
+  width: 30%;
   height: 100%;
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: center;
-}
-
-.previewContainer {
-  border: 1px solid blue;
   border-radius: 0 16px 16px 0;
-  width: 65%;
-  height: 100%;
-}
+  color: #2a245e;
+  font-size: 1rem;
 
-.number,
-.name {
   writing-mode: vertical-rl;
   text-orientation: mixed;
   transform: rotate(180deg);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  padding: 10px;
+
+  border-top: 1px solid #2a245e;
+  border-left: 2px dashed #2a245e;
 }
+
+.leftSide .number {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+/* -------------------------------------------------------------------- */
+
+.rightSide {
+  width: 70%;
+  height: 100%;
+  border-radius: 0 16px 16px 0;
+}
+
+.header {
+  width: 100%;
+  height: 30%;
+  border-radius: 0 16px 0 0;
+  display: flex;
+}
+
+.titleSubtitle {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 80%;
+  height: 100%;
+}
+
+.numberBox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20%;
+  height: 100%;
+  border-radius: 0 16px 0 0;
+  background-color: #2a245e;
+}
+
+.numberBox .number {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #2a245e;
+}
+
+.subtitle {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #2a245e;
+}
+
+.section {
+  width: 100%;
+  height: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 10px;
+}
+
+.footer {
+  width: 100%;
+  height: 20%;
+  border-radius: 0 0 16px 0;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #2a245e;
+  color: #fff;
+  font-weight: 700;
+}
+
+.footer .price {
+  font-size: 1.5rem;
+}
+
+/* -------------------------------------------------------------------- */
+

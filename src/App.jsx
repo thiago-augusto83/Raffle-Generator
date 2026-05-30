@@ -44,6 +44,14 @@ const App = () => {
     setIsModalOpen(true);
   };
 
+  const handleCloseModal = () => {
+    setIsModalOpen(false);
+  };
+        
+  const handleGeneratePdf = () => {
+    console.log("Generate PDF");
+  };
+
   return (
     <main className={style.mainContainer}>
       <header className={style.mainHeader}>
@@ -61,8 +69,15 @@ const App = () => {
       />
 
       {isModalOpen && (
-        <Modal>
-          <TicketPreview formData={formData} raffleNumber="0001" />
+        <Modal onClose={handleCloseModal} onGeneratePdf={handleGeneratePdf}>
+          {/* raffleNumber={tickets[0]?.number} */}
+          {/* Peque o primeiro número do array de tickets e passe para o componente TicketPreview */}
+          {/* Optional chaining: se existir um ticket na posição 0, retorna o number.
+          Caso contrário retorna undefined. */}
+          <TicketPreview
+            formData={formData}
+            raffleNumber={tickets[0]?.number}
+          />
         </Modal>
       )}
     </main>
