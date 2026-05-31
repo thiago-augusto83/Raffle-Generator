@@ -37,6 +37,36 @@ const App = () => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
+
+    if (
+      !formData.title ||
+      !formData.prize ||
+      !formData.drawDate ||
+      !formData.price ||
+      !formData.quantity
+    ) {
+      alert("Preencha todos os campos obrigatórios.");
+      return;
+    }
+
+    // PARA O FUTURO
+    //     const requiredFields = [
+    //   formData.title,
+    //   formData.prize,
+    //   formData.drawDate,
+    //   formData.price,
+    //   formData.quantity,
+    // ];
+
+    // const hasEmptyField = requiredFields.some(
+    //   (field) => !field
+    // );
+
+    // if (hasEmptyField) {
+    //   alert("Preencha todos os campos obrigatórios.");
+    //   return;
+    // }
+
     const quantity = Number(formData.quantity);
     const generatedTickets = generateTickets(quantity);
 
@@ -47,7 +77,7 @@ const App = () => {
   const handleCloseModal = () => {
     setIsModalOpen(false);
   };
-        
+
   const handleGeneratePdf = () => {
     console.log("Generate PDF");
   };
