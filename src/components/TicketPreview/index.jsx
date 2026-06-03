@@ -31,43 +31,46 @@ const TicketPreview = ({ formData, raffleNumber }) => {
       <div className={style.ticketBox}>
         {/* Box lateral que vai conter o canhoto do bilhete */}
         <div className={style.leftSide}>
-          <p className={style.number}>{raffleNumber}</p>{" "}
-          <p className={style.name}>Nome: _________________</p>{" "}
-          <p className={style.fone}>Contato: (__)_____ - _____</p>
+          <p className={style.number}>{raffleNumber}</p>
+          <p className={style.name}>Nome: ________________</p>
+          <p className={style.fone}>Contato: (__)_____ - ____</p>
+          <p className={style.endereco}>Endereço: _____________</p>
+          <p>_______________________</p>
         </div>
 
         {/* Box que vai conter os dados do form */}
         <div className={style.rightSide}>
           <header className={style.header}>
-            <div className={style.titleSubtitle}>
-              <p className={style.title}>{formData.title}</p>
-              {/* Se existir um subtitle, retorna o subtitle. Caso contrário retorna undefined. */}
-              {/* Se não tiver subtitle, não mostra nada */}
-              {/* Se existir um subtitle, mostra o <p> com o subtitle */}
-              {formData.subtitle && (
-                <p className={style.subtitle}>{formData.subtitle}</p>
-              )}
-            </div>
-
-            <div className={style.numberBox}>
-              <p className={style.number}>{raffleNumber}</p>
-            </div>
+            <p className={style.prize}>Prêmio: {formData.prize}</p>
           </header>
 
           <section className={style.section}>
-            {/* Se existir uma descrição, retorna a descrição. Caso contrário retorna undefined. */}
-            {/* Se não tiver descrição, não mostra nada */}
-            {/* Se existir uma descrição, mostra o <p> com a descrição */}
-            <p className={style.description}>
-              {formData.description ||
-                "Nenhuma informação complementar informada."}
-            </p>
-            <p className={style.prize}>Prêmio: {formData.prize}</p>
+            <div className={style.titleBox}>
+              <p className={style.title}>{formData.title}</p>
+            </div>
+            {/* Box que vai conter o preço da rifa */}
+            <div className={style.priceBox}>
+              <p className={style.price}>
+                Valor da rifa: {formatPrice(formData.price)}
+              </p>
+            </div>
+
+            <div className={style.descriptionBox}>
+              {/* Se existir uma descrição, retorna a descrição. Caso contrário retorna undefined. */}
+              {/* Se não tiver descrição, não mostra nada */}
+              {/* Se existir uma descrição, mostra o <p> com a descrição */}
+              <p className={style.description}>
+                {formData.description ||
+                  "Nenhuma informação complementar informada."}
+              </p>
+            </div>
           </section>
 
           <footer className={style.footer}>
             <p className={style.drawDate}>Sorteio: {formattedDate}</p>
-            <p className={style.price}>{formatPrice(formData.price)}</p>
+            <div className={style.numberBox}>
+              <p className={style.number}>{raffleNumber}</p>
+            </div>
           </footer>
         </div>
       </div>

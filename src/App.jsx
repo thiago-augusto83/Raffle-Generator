@@ -10,7 +10,6 @@ const App = () => {
 
   const [formData, setFormData] = useState({
     title: "",
-    subtitle: "",
     description: "",
     prize: "",
     drawDate: "",

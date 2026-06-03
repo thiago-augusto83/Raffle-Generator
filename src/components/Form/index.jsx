@@ -19,16 +19,6 @@ const Form = ({ formData, handleChange, handleSubmit }) => {
           placeholder="Ex: Rifa Beneficente Escola Primavera."
         />
 
-        <label htmlFor="subtitle">Subtitulo:</label>
-        <input
-          type="text"
-          id="subtitle"
-          name="subtitle"
-          value={formData.subtitle}
-          onChange={handleChange}
-          placeholder="Ex: Em prol da reforma da quadra."
-        />
-
         <label htmlFor="description">Descrição da ação / evento:</label>
         <textarea
           id="description"
