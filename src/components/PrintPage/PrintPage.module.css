@@ -1,0 +1,13 @@
+.a4Page {
+  width: 210mm;
+  min-height: 297mm;
+  margin: 0 auto;
+  padding: 7mm 8mm;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5mm;
+  background: #f5f4f0;
+  box-sizing: border-box;
+  font-family: "Barlow", sans-serif;
+  border: 1px solid black;
+}

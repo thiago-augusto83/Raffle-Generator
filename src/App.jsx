@@ -3,10 +3,12 @@ import style from "./App.module.css";
 import { Form } from "./components/Form";
 import { Modal } from "./components/Modal";
 import { TicketPreview } from "./components/TicketPreview";
+import { PrintPage } from "./components/PrintPage";
 
 const App = () => {
   const [tickets, setTickets] = useState([]);
   const [isModalOpen, setIsModalOpen] = useState(false);
+  const [isPrintMode, setIsPrintMode] = useState(false);
 
   const [formData, setFormData] = useState({
     title: "",
@@ -78,8 +80,13 @@ const App = () => {
   };
 
   const handleGeneratePdf = () => {
+    setIsPrintMode(true);
     console.log("Generate PDF");
   };
+
+  if (isPrintMode) {
+    return <PrintPage formData={formData} tickets={tickets} />;
+  }
 
   return (
     <main className={style.mainContainer}>
