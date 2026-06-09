@@ -67,7 +67,7 @@ const TicketPreview = ({ formData, raffleNumber }) => {
           </section>
 
           <footer className={style.footer}>
-            <p className={style.drawDate}>Sorteio: {formattedDate}</p>
+            <p className={style.drawDate}>Sorteio dia: {formattedDate}</p>
             <div className={style.numberBox}>
               <p className={style.number}>{raffleNumber}</p>
             </div>

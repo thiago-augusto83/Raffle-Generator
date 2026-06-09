@@ -1,18 +1,15 @@
 .ticketBox {
   width: 100%;
-  height: 75%;
-  border-radius: 16px 16px 0 0;
+  border: 1px solid #2a245e;
   display: flex;
 }
 
 /* -------------------------------------------------------------------- */
 
 .leftSide {
-  width: 30%;
-  height: 90%;
-  border-radius: 0 16px 16px 0;
+  width: 22%;
   color: #2a245e;
-  font-size: 1rem;
+  font-size: 0.75rem;
 
   writing-mode: vertical-rl;
   text-orientation: mixed;
@@ -21,90 +18,111 @@
   display: flex;
   flex-direction: column;
   justify-content: space-around;
-  padding: 10px;
+  padding: 6px;
 
-  border-top: 1px solid #2a245e;
   border-left: 2px dashed #2a245e;
 }
 
 .leftSide .number {
-  font-size: 1.5rem;
+  font-size: 1rem;
   font-weight: 600;
 }
 
 /* -------------------------------------------------------------------- */
 
 .rightSide {
-  width: 70%;
-  height: 100%;
-  border-radius: 0 16px 16px 0;
+  width: 78%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
+
+/* -------------------------------------------------------------------- */
 
 .header {
   width: 100%;
-  height: 20%;
-  border-radius: 0 16px 0 0;
   display: flex;
   justify-content: center;
   align-items: center;
-  font-size: 1.4rem;
+
+  padding: 4px;
+
+  font-size: 0.9rem;
   font-weight: 600;
+
   border-bottom: 1px solid #2a245e;
 }
 
 .numberBox .number {
-  font-size: 1.8rem;
+  font-size: 1.2rem;
   font-weight: 600;
   color: #fff;
 }
 
+/* -------------------------------------------------------------------- */
+
 .section {
   width: 100%;
-  height: 50%;
+
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  align-items: flex-start;
+  align-items: center;
+
+  gap: 4px;
+
+  padding: 4px;
 }
 
 .priceBox {
   width: 100%;
-  height: 30%;
+
   display: flex;
   justify-content: center;
   align-items: center;
-  font-size: 1.3rem;
+
+  font-size: 0.8rem;
   font-weight: 600;
 }
 
 .titleBox {
   width: 100%;
-  height: 30%;
+
   display: flex;
   justify-content: center;
   align-items: center;
-  font-size: 1.1rem;
+
+  text-align: center;
+
+  font-size: 0.8rem;
   font-weight: 600;
+
   color: #2a245e;
 }
 
 .descriptionBox {
   width: 100%;
-  height: 40%;
-  text-align: justify;
-  padding: 10px;
-  font-size: 0.9rem;
+
+  text-align: center;
+
+  padding: 2px 6px;
+
+  font-size: 0.7rem;
 }
+
+/* -------------------------------------------------------------------- */
 
 .footer {
   width: 100%;
-  height: 20%;
-  border-radius: 0 0 16px 0;
+
   display: flex;
   justify-content: space-between;
-  padding: 10px;
   align-items: center;
+
+  padding: 4px 8px;
+
   background-color: #2a245e;
   color: #fff;
+
+  font-size: 0.7rem;
   font-weight: 700;
 }

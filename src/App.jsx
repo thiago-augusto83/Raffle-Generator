@@ -84,8 +84,18 @@ const App = () => {
     console.log("Generate PDF");
   };
 
+  const handleClosePrintPage = () => {
+    setIsPrintMode(false);
+  };
+
   if (isPrintMode) {
-    return <PrintPage formData={formData} tickets={tickets} />;
+    return (
+      <PrintPage
+        formData={formData}
+        tickets={tickets}
+        onBack={handleClosePrintPage}
+      />
+    );
   }
 
   return (
