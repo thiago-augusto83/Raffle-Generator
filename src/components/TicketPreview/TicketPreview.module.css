@@ -1,15 +1,16 @@
 .ticketBox {
   width: 100%;
+  height: 36mm;           /* altura fixa: 8 tickets × 36mm = 288mm */
   border: 1px solid #2a245e;
   display: flex;
+  box-sizing: border-box;
+  overflow: hidden;
 }
-
-/* -------------------------------------------------------------------- */
 
 .leftSide {
   width: 22%;
   color: #2a245e;
-  font-size: 0.75rem;
+  font-size: 0.6rem;       /* reduzido */
 
   writing-mode: vertical-rl;
   text-orientation: mixed;
@@ -18,17 +19,15 @@
   display: flex;
   flex-direction: column;
   justify-content: space-around;
-  padding: 6px;
+  padding: 4px;            /* reduzido */
 
   border-left: 2px dashed #2a245e;
 }
 
 .leftSide .number {
-  font-size: 1rem;
+  font-size: 0.75rem;      /* reduzido */
   font-weight: 600;
 }
-
-/* -------------------------------------------------------------------- */
 
 .rightSide {
   width: 78%;
@@ -37,92 +36,76 @@
   justify-content: space-between;
 }
 
-/* -------------------------------------------------------------------- */
-
 .header {
   width: 100%;
   display: flex;
   justify-content: center;
   align-items: center;
 
-  padding: 4px;
+  padding: 3px;            /* reduzido */
 
-  font-size: 0.9rem;
+  font-size: 0.75rem;      /* reduzido */
   font-weight: 600;
 
   border-bottom: 1px solid #2a245e;
 }
 
 .numberBox .number {
-  font-size: 1.2rem;
+  font-size: 1rem;         /* reduzido */
   font-weight: 600;
   color: #fff;
 }
 
-/* -------------------------------------------------------------------- */
-
 .section {
   width: 100%;
-
   display: flex;
   flex-direction: column;
   align-items: center;
 
-  gap: 4px;
-
-  padding: 4px;
+  gap: 2px;                /* reduzido */
+  padding: 3px;            /* reduzido */
 }
 
 .priceBox {
   width: 100%;
-
   display: flex;
   justify-content: center;
   align-items: center;
 
-  font-size: 0.8rem;
+  font-size: 0.68rem;      /* reduzido */
   font-weight: 600;
 }
 
 .titleBox {
   width: 100%;
-
   display: flex;
   justify-content: center;
   align-items: center;
-
   text-align: center;
 
-  font-size: 0.8rem;
+  font-size: 0.68rem;      /* reduzido */
   font-weight: 600;
-
   color: #2a245e;
 }
 
 .descriptionBox {
   width: 100%;
-
   text-align: center;
-
-  padding: 2px 6px;
-
-  font-size: 0.7rem;
+  padding: 1px 6px;        /* reduzido */
+  font-size: 0.6rem;       /* reduzido */
 }
-
-/* -------------------------------------------------------------------- */
 
 .footer {
   width: 100%;
-
   display: flex;
   justify-content: space-between;
   align-items: center;
 
-  padding: 4px 8px;
+  padding: 3px 8px;        /* reduzido */
 
   background-color: #2a245e;
   color: #fff;
 
-  font-size: 0.7rem;
+  font-size: 0.62rem;      /* reduzido */
   font-weight: 700;
 }

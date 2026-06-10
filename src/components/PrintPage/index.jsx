@@ -6,16 +6,14 @@ const PrintPage = ({ formData, tickets, onBack }) => {
     window.print();
   };
 
-  return (
-    <div className={style.a4Page}>
-      {tickets.slice(0, 8).map((ticket) => (
-        <TicketPreview
-          key={ticket.number}
-          formData={formData}
-          raffleNumber={ticket.number}
-        />
-      ))}
+  // Agrupa os tickets em páginas de 8
+  const pages = [];
+  for (let i = 0; i < tickets.length; i += 8) {
+    pages.push(tickets.slice(i, i + 8));
+  }
 
+  return (
+    <div className={style.container}>
       <div className={style.buttonsContainer}>
         <button className={style.btnOnBack} onClick={onBack}>
           Voltar
@@ -24,6 +22,18 @@ const PrintPage = ({ formData, tickets, onBack }) => {
           Imprimir
         </button>
       </div>
+
+      {pages.map((pageTickets, pageIndex) => (
+        <div key={pageIndex} className={style.a4Page}>
+          {pageTickets.map((ticket) => (
+            <TicketPreview
+              key={ticket.number}
+              formData={formData}
+              raffleNumber={ticket.number}
+            />
+          ))}
+        </div>
+      ))}
     </div>
   );
 };
